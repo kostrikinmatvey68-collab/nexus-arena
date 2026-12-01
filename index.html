@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS ARENA — Игровое сообщество</title>
+  <meta name="description" content="Игровое сообщество NEXUS ARENA. Присоединяйся к турнирам, находи команду и играй.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Навигация -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar__logo">
+        <span class="logo-text">NEXUS<span class="logo-accent">ARENA</span></span>
+      </a>
+      <ul class="navbar__menu" id="navbarMenu">
+        <li><a href="#home" class="nav-link">Главная</a></li>
+        <li><a href="#about" class="nav-link">О сообществе</a></li>
+        <li><a href="#games" class="nav-link">Игры</a></li>
+        <li><a href="#tournaments" class="nav-link">Турниры</a></li>
+        <li><a href="#team" class="nav-link">Команда</a></li>
+        <li><a href="#news" class="nav-link">Новости</a></li>
+        <li><a href="#join" class="nav-link nav-link--primary">Присоединиться</a></li>
+      </ul>
+      <button class="navbar__toggle" id="navbarToggle" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Главная секция -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__circle hero__circle--1"></div>
+      <div class="hero__circle hero__circle--2"></div>
+      <div class="hero__circle hero__circle--3"></div>
+    </div>
+    <div class="container">
+      <div class="hero__content-wrapper">
+        <div class="hero__content">
+          <h1 class="hero__title">ИГРАЙ.<br>ПОБЕЖДАЙ.<br>СТАНОВИСЬ ЛЕГЕНДОЙ.</h1>
+          <p class="hero__subtitle">NEXUS ARENA — игровое сообщество, объединяющее игроков, команды и любителей киберспорта. Присоединяйся к нам и прояви себя!</p>
+          <div class="hero__buttons">
+            <a href="#join" class="btn btn--primary btn--cta">Присоединиться</a>
+            <a href="#tournaments" class="btn btn--secondary">Наши турниры</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__game-image">
+            <div class="hero__game-image-content">
+              <span>🎮</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О сообществе -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">О сообществе</h2>
+        <p class="section-subtitle">Что мы делаем</p>
+      </div>
+      <div class="about__content">
+        <p class="about__text">NEXUS ARENA — это сообщество для тех, кто ищет единомышленников, хочет проверить свои силы в турнирах и проводить время с пользой. Мы объединяем игроков, организуем соревнования и создаем комфортную атмосферу для всех участников.</p>
+        <div class="about__features">
+          <div class="feature-item">
+            <div class="feature-icon">👥</div>
+            <h3>Объединение игроков</h3>
+            <p>Находим команду и новых друзей</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🏆</div>
+            <h3>Проведение турниров</h3>
+            <p>Регулярные соревнования для всех</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🎯</div>
+            <h3>Поиск команды</h3>
+            <p>Ищем идеальный состав</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🎮</div>
+            <h3>Совместные мероприятия</h3>
+            <p>Игровые вечеринки и стримы</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Игры -->
+  <section class="games" id="games">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Игры, в которые мы играем</h2>
+        <p class="section-subtitle">Популярные игры сообщества</p>
+      </div>
+      <div class="games__grid">
+        <div class="game-card fade-in">
+          <div class="game-icon">⛏️</div>
+          <h3 class="game-title">Minecraft</h3>
+          <p class="game-desc">Строительство, выживание и креативные проекты в любимом песочнице.</p>
+        </div>
+        <div class="game-card fade-in">
+          <div class="game-icon">🔫</div>
+          <h3 class="game-title">Counter-Strike 2</h3>
+          <p class="game-desc">Тактические шутеры с командным взаимодействием и стратегией.</p>
+        </div>
+        <div class="game-card fade-in">
+          <div class="game-icon">⚔️</div>
+          <h3 class="game-title">Valorant</h3>
+          <p class="game-desc">Командный тактический шутер с уникальными агентами и скинами.</p>
+        </div>
+        <div class="game-card fade-in">
+          <div class="game-icon">⚔️</div>
+          <h3 class="game-title">Dota 2</h3>
+          <p class="game-desc">Классический MOBA с глубокой стратегией и эпическими боями.</p>
+        </div>
+        <div class="game-card fade-in">
+          <div class="game-icon">🏗️</div>
+          <h3 class="game-title">Fortnite</h3>
+          <p class="game-desc">Баттл рояль с уникальной механикой строительства и скинами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Турниры -->
+  <section class="tournaments" id="tournaments">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Турниры</h2>
+        <p class="section-subtitle">Демонстрационные мероприятия</p>
+      </div>
+      <div class="tournaments__grid">
+        <div class="tournament-card fade-in">
+          <div class="tournament-header">
+            <span class="tournament-tag">demо</span>
+            <h3 class="tournament-title">NEXUS Cup #1</h3>
+          </div>
+          <div class="tournament-info">
+            <div class="tournament-meta">
+              <span class="meta-item">📅 15 декабря 2026</span>
+              <span class="meta-item">🎮 Counter-Strike 2</span>
+            </div>
+            <div class="tournament-prize">
+              <span class="prize-icon">💰</span>
+              <span class="prize-amount">50 000 ₽</span>
+            </div>
+          </div>
+        </div>
+        <div class="tournament-card fade-in">
+          <div class="tournament-header">
+            <span class="tournament-tag">demо</span>
+            <h3 class="tournament-title">Valorant Showdown</h3>
+          </div>
+          <div class="tournament-info">
+            <div class="tournament-meta">
+              <span class="meta-item">📅 20 декабря 2026</span>
+              <span class="meta-item">⚔️ Valorant</span>
+            </div>
+            <div class="tournament-prize">
+              <span class="prize-icon">💰</span>
+              <span class="prize-amount">30 000 ₽</span>
+            </div>
+          </div>
+        </div>
+        <div class="tournament-card fade-in">
+          <div class="tournament-header">
+            <span class="tournament-tag">demо</span>
+            <h3 class="tournament-title">Minecraft Builder's Cup</h3>
+          </div>
+          <div class="tournament-info">
+            <div class="tournament-meta">
+              <span class="meta-item">📅 25 декабря 2026</span>
+              <span class="meta-item">⛏️ Minecraft</span>
+            </div>
+            <div class="tournament-prize">
+              <span class="prize-icon">💰</span>
+              <span class="prize-amount">25 000 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Команда -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Наша команда</h2>
+        <p class="section-subtitle">Вымышленные участники</p>
+      </div>
+      <div class="team__grid">
+        <div class="team-member fade-in">
+          <div class="member-avatar">👤</div>
+          <div class="member-info">
+            <h3 class="member-name">Shadow_Ninja</h3>
+            <p class="member-role">Капитан команды</p>
+            <p class="member-game">Love: Counter-Strike 2</p>
+          </div>
+        </div>
+        <div class="team-member fade-in">
+          <div class="member-avatar">👤</div>
+          <div class="member-info">
+            <h3 class="member-name">PixelMaster</h3>
+            <p class="member-role">Стратег</p>
+            <p class="member-game">Love: Dota 2</p>
+          </div>
+        </div>
+        <div class="team-member fade-in">
+          <div class="member-avatar">👤</div>
+          <div class="member-info">
+            <h3 class="member-name">Rage_Queen</h3>
+            <p class="member-role">Атакующий</p>
+            <p class="member-game">Love: Valorant</p>
+          </div>
+        </div>
+        <div class="team-member fade-in">
+          <div class="member-avatar">👤</div>
+          <div class="member-info">
+            <h3 class="member-name">Block_Lover</h3>
+            <p class="member-role">Строитель</p>
+            <p class="member-game">Love: Minecraft</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Новости -->
+  <section class="news" id="news">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Новости</h2>
+        <p class="section-subtitle">События сообщества</p>
+      </div>
+      <div class="news__grid">
+        <div class="news-card fade-in">
+          <div class="news-date">12 дек 2026</div>
+          <h3 class="news-title">Открыт набор в новые команды</h3>
+          <p class="news-text">Ищем активных игроков для участия в предстоящих турнирах. Присоединяйся к нам!</p>
+        </div>
+        <div class="news-card fade-in">
+          <div class="news-date">08 дек 2026</div>
+          <h3 class="news-title">Обновлено расписание турниров</h3>
+          <p class="news-text">Встречайте новое расписание соревнований на декабрь! Больше призов, интереснее игры.</p>
+        </div>
+        <div class="news-card fade-in">
+          <div class="news-date">01 дек 2026</div>
+          <h3 class="news-title">NEXUS ARENA запущен</h3>
+          <p class="news-text">Добро пожаловать в наше игровое сообщество! Готовы начать приключение?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Присоединиться -->
+  <section class="join" id="join">
+    <div class="container">
+      <div class="join__content">
+        <h2 class="join__title">Готов стать частью NEXUS ARENA?</h2>
+        <p class="join__subtitle">Присоединяйся к нашему сообществу и играй с лучшими!</p>
+        <div class="join__buttons">
+          <a href="#" class="btn btn--discord">Discord</a>
+          <a href="#" class="btn btn--telegram">Telegram</a>
+          <a href="#" class="btn btn--vk">ВКонтакте</a>
+        </div>
+        <p class="join-hint">⚠️ Кнопки ведут на заглушки. Замените их реальными ссылками.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <span class="logo-text">NEXUS<span class="logo-accent">ARENA</span></span>
+        </div>
+        <div class="footer__nav">
+          <a href="#home">Главная</a>
+          <a href="#about">О сообществе</a>
+          <a href="#games">Игры</a>
+          <a href="#tournaments">Турниры</a>
+          <a href="#team">Команда</a>
+          <a href="#news">Новости</a>
+          <a href="#join">Присоединиться</a>
+        </div>
+        <div class="footer__socials">
+          <a href="#" class="social-icon">discord</a>
+          <a href="#" class="social-icon">telegram</a>
+          <a href="#" class="social-icon">vk</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 NEXUS ARENA. Демонстрационный проект.</span>
+        <span>Создано для портфолио веб-разработчика</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Кнопка вверх -->
+  <button class="back-to-top" id="backToTop" aria-label="Вверх">
+    <span class="arrow-up">↑</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
